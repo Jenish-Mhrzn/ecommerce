@@ -1,0 +1,64 @@
+.women {
+  height: auto;
+  background-color:rgba(246, 103, 127, 0.295); 
+  padding: 80px;
+  justify-content: center;
+  width: 100%;
+  
+}
+
+.images {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  padding-left: 8%;
+  padding-right: 10%;
+  border: none;
+}
+
+.image img {
+  height: 300px;
+  width: 350px;
+  border-radius: 20px 20px 0 0;
+}
+
+.image {
+  height: 430px;
+  width: 350px;
+  /* background-color: red; */
+  border-radius: 20px;
+}
+
+.women_color{
+  background-color:rgb(255, 172, 182);
+  height: 140px ;
+  border-radius: 0 0 20px 20px;
+  margin-top: 0;
+}
+.limited {
+  font-size: 30px;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.women-cart {
+    width: 90%;
+    height: 40px;
+    font-size: 20px;
+    border-radius: 20px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+    margin-left: 1rem;
+}
+.image {
+  transition: transform 0.5s ease;
+}
+.image:hover {
+  box-shadow: 10px 10px 5px black;
+  transform: scale(1.05);
+}
+
+.women-name{
+  text-align: center;
+  padding-top: 1rem;
+}

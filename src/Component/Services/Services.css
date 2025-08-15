@@ -1,0 +1,25 @@
+.services {
+  text-align: center;
+  padding: 2rem;
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 2rem;
+ 
+}
+
+.service-card {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.service-card:hover{
+    box-shadow: 8px 8px 2px black;
+}
+
+.service-card h2{
+   margin-bottom: 20px;
+}
+
